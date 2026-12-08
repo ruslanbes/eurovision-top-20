@@ -117,6 +117,18 @@
       "song": "Bella"
     },
     {
+      "artist": "Aina Abdul",
+      "entries": [
+        {
+          "period": "2026-11",
+          "ranks": [
+            15
+          ]
+        }
+      ],
+      "song": "Bluest Sky"
+    },
+    {
       "artist": "Akylas",
       "entries": [
         {
@@ -172,6 +184,12 @@
           "period": "2026-10",
           "ranks": [
             7
+          ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            12
           ]
         }
       ],
@@ -773,6 +791,12 @@
           "ranks": [
             1
           ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            1
+          ]
         }
       ],
       "song": "Fairytale"
@@ -856,6 +880,12 @@
           "period": "2026-10",
           "ranks": [
             13
+          ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            20
           ]
         }
       ],
@@ -1732,6 +1762,12 @@
           "ranks": [
             9
           ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            10
+          ]
         }
       ],
       "song": "Rim Tim Tagi Dim"
@@ -2139,6 +2175,13 @@
           "period": "2026-09",
           "ranks": [
             5
+          ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            2,
+            7
           ]
         }
       ],
@@ -2558,6 +2601,12 @@
           "ranks": [
             2,
             17
+          ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            3
           ]
         }
       ],
@@ -4637,6 +4686,12 @@
           "ranks": [
             10
           ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            11
+          ]
         }
       ],
       "song": "Europapa"
@@ -5454,6 +5509,12 @@
           "ranks": [
             16
           ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            16
+          ]
         }
       ],
       "song": "#eurodab"
@@ -6261,6 +6322,12 @@
           "ranks": [
             5
           ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            9
+          ]
         }
       ],
       "song": "Uno"
@@ -7043,6 +7110,18 @@
         }
       ],
       "song": "Do It For Your Lover"
+    },
+    {
+      "artist": "MANG x DAOU",
+      "entries": [
+        {
+          "period": "2026-11",
+          "ranks": [
+            19
+          ]
+        }
+      ],
+      "song": "Aroma"
     },
     {
       "artist": "maNga",
@@ -8896,6 +8975,12 @@
           "ranks": [
             11
           ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            14
+          ]
         }
       ],
       "song": "Michelle"
@@ -10052,6 +10137,12 @@
           "ranks": [
             14
           ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            17
+          ]
         }
       ],
       "song": "Mon Amour"
@@ -10387,6 +10478,12 @@
           "ranks": [
             8
           ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            13
+          ]
         }
       ],
       "song": "Run Away"
@@ -10546,6 +10643,18 @@
         }
       ],
       "song": "On Fire"
+    },
+    {
+      "artist": "Thinla",
+      "entries": [
+        {
+          "period": "2026-11",
+          "ranks": [
+            5
+          ]
+        }
+      ],
+      "song": "BAE"
     },
     {
       "artist": "Tijana Bogićević",
@@ -10710,6 +10819,13 @@
             3,
             4
           ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            4,
+            6
+          ]
         }
       ],
       "song": "Espresso Macchiato"
@@ -10745,6 +10861,12 @@
           "period": "2026-10",
           "ranks": [
             12
+          ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            8
           ]
         }
       ],
@@ -11081,6 +11203,12 @@
           "period": "2026-10",
           "ranks": [
             15
+          ]
+        },
+        {
+          "period": "2026-11",
+          "ranks": [
+            18
           ]
         }
       ],
@@ -11495,6 +11623,7 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ]
 }

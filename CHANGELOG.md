@@ -4,6 +4,16 @@ All notable changes to this project. Format based on [Keep a Changelog](https://
 
 ## [Unreleased]
 
+### Added
+
+- **Eurovision Song Contest Asia 2027** results.
+- **Episode 2026-11**.
+
+### Changed
+
+- Build-up rank is now Europe-only.
+- **After May debut** insight is now hidden.
+
 ## [0.8.2] - 2026-11-07
 
 ### Added
@@ -12,7 +22,7 @@ All notable changes to this project. Format based on [Keep a Changelog](https://
 
 ### Changed
 
-- **`new-episode`** — omit `YYYY-MM` to create the month after the latest raw episode (`make new-episode`).
+- **`new-episode`** — parameter `YYYY-MM` is made optional.
 
 ## [0.8.1] - 2026-10-29
 

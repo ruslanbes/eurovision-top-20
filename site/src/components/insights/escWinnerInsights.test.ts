@@ -66,13 +66,24 @@ describe("computeUncrownedRows", () => {
     const ctx = fixtureContext();
     const rows = computeUncrownedRows(ctx);
 
-    expect(rows).toHaveLength(1);
-    expect(rows[0]).toMatchObject({
-      year: "2025",
-      rank: 2,
-      linkLabel: expect.stringMatching(/JJ/),
-    });
-    expect(rows[0]?.linkHref).toMatch(/youtube\.com/);
+    expect(rows).toHaveLength(2);
+    expect(rows).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          year: "2025",
+          region: "Europe",
+          rank: 2,
+          linkLabel: expect.stringMatching(/JJ/),
+        }),
+        expect.objectContaining({
+          year: "2026",
+          region: "Asia",
+          rank: 2,
+          linkLabel: expect.stringMatching(/CARMELLE/),
+        }),
+      ]),
+    );
+    expect(rows.every((row) => /youtube\.com/.test(row.linkHref ?? ""))).toBe(true);
     expect(rows.some((row) => row.year === "2024")).toBe(false);
   });
 
@@ -199,11 +210,11 @@ describe("esc winner insight blocks", () => {
       expect(uncrowned.showHitColumn).toBe(false);
       expect(uncrowned.showRankColumn).toBe(true);
       expect(uncrowned.rankColumnLabel).toBe("Best rank");
-      expect(buildUp.showRegionColumn).toBe(true);
+      expect(buildUp.showRegionColumn).toBe(false);
       expect(uncrowned.showRegionColumn).toBe(true);
       expect(buildUp.rows.every((row) => row.region === "Europe")).toBe(true);
       expect(buildUp.rows.length).toBe(5);
-      expect(uncrowned.rows).toHaveLength(1);
+      expect(uncrowned.rows).toHaveLength(2);
       expect(uncrowned.rows[0]).toMatchObject({
         year: "2025",
         rank: 2,

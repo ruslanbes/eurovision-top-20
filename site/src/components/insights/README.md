@@ -39,7 +39,7 @@ Each plugin implements `InsightDefinition<P>`:
 | `defaultParams` | Typed thresholds and limits |
 | `compute(ctx, params)` | Returns an `InsightResult`, or `null` to skip the block |
 
-`registry.ts` holds `INSIGHT_ORDER` — the display order on the page. Export the definition from your module and append it there.
+`registry.ts` holds `INSIGHT_ORDER` — the display order on the page. Export the definition from your module and append it there. `HIDDEN_INSIGHTS` parks finished insights that are not rendered (currently **After May debut**, `post-may-debut`); move one back into `INSIGHT_ORDER` to show it.
 
 `InsightsPage` collects all `needs`, loads context once, runs each `compute` with `defaultParams`, and drops blocks that return `null`.
 
@@ -71,7 +71,7 @@ Pick the shape that matches the insight UI. `InsightBlock` dispatches on `viewKi
 
 | Insight | Id | Notes |
 |---------|-----|-------|
-| Build-up rank | `esc-build-up-rank` | Build-up window rank `n of m` per winner, linked to Songs (2022+) |
+| Build-up rank | `esc-build-up-rank` | Build-up window rank `n of m` per Europe ESC winner, linked to Songs (2022+); Europe-only, no Region column |
 | Uncrowned | `esc-uncrowned` | Winners since 2017 who never hit #1 in any episode; best rank column |
 
 Shared helpers: `escWinnerData.ts` (rank index, winner lookup, `bestRankForWinnerVideos`).

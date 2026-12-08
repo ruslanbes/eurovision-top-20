@@ -113,7 +113,7 @@ site/src/components/insights/blocks/TableBlock.tsx
   SongChartEscTable — Chart points | Year | ESC | Song
 
 site/src/components/insights/registry.ts
-  append theOtherTop20 to INSIGHT_ORDER (suggest after postMayDebut or dominant leaders)
+  append theOtherTop20 to INSIGHT_ORDER (suggest after multiVersionEpisode or dominant leaders)
 ```
 
 Reuse `formatEscFinalPlace` from `site/src/components/stats/escFinalPlace.ts`.

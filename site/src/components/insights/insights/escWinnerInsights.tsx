@@ -12,7 +12,7 @@ import {
   songMetaFromSongLatest,
   winnerRankInBuildUpPool,
 } from "../buildUpRankUtils";
-import { formatRegion, REGION_ORDER, type Region } from "../../stats/region";
+import { formatRegion, REGION_EUROPE, REGION_ORDER, type Region } from "../../stats/region";
 import type { VideoStatsRow } from "../../stats/types";
 import type {
   InsightContext,
@@ -91,10 +91,11 @@ export function computeBuildUpRankRows(ctx: InsightContext): InsightTableRow[] {
   const songMeta = songMetaFromSongLatest(ctx.songLatest);
   const rows: InsightTableRow[] = [];
 
+  // Europe-only: the May-to-April pre-contest window is built around the May ESC final.
   for (const { region, year } of contestsWithWinners(
     ctx.videoLatest,
     BUILD_UP_RANK_MIN_CONTEST_YEAR,
-  )) {
+  ).filter((contest) => contest.region === REGION_EUROPE)) {
     const winners = winnerVideosForYear(ctx.videoLatest, region, year);
     const video = primaryWinnerVideo(winners);
     if (!video?.artist?.trim() || !video.song?.trim()) {
@@ -175,11 +176,11 @@ export const escBuildUpRank: InsightDefinition<Record<string, never>> = {
       rows,
       "Build-up rank",
       "Where each winner stood before the contest compared to other contestants.",
-      "Rank = position among that year’s entries that charted at least once in the pre-contest window (May prior year through April). Years 2022 onward.",
+      "Europe-only. Rank = position among that year’s entries that charted at least once in the pre-contest window (May prior year through April). Years 2022 onward.",
       {
         showHitColumn: false,
         showRankColumn: true,
-        showRegionColumn: true,
+        showRegionColumn: false,
         rankColumnLabel: "Build-up rank",
         linkColumnLabel: "ESC winner",
       },

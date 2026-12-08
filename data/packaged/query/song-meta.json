@@ -49,6 +49,18 @@
       "youtube_watch_url": "https://www.youtube.com/watch?v=03FaNB7J0A4"
     },
     {
+      "artist": "Aina Abdul",
+      "country": "Malaysia",
+      "esc_final_place": 4,
+      "fire": false,
+      "flag": "🇲🇾",
+      "region": "asia",
+      "song": "Bluest Sky",
+      "year": 2026,
+      "youtube_video_id": "wk6BMLVwGfY",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=wk6BMLVwGfY"
+    },
+    {
       "artist": "Akylas",
       "country": "Greece",
       "esc_final_place": 10,
@@ -459,14 +471,14 @@
     {
       "artist": "CARMELLE",
       "country": "Philippines",
-      "esc_final_place": "PENDING",
+      "esc_final_place": 1,
       "fire": false,
       "flag": "🇵🇭",
       "region": "asia",
       "song": "Sobra-Sobra",
       "year": 2026,
-      "youtube_video_id": "LZQg6YKsvJ8",
-      "youtube_watch_url": "https://www.youtube.com/watch?v=LZQg6YKsvJ8"
+      "youtube_video_id": "ccfIW1zsNdM",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=ccfIW1zsNdM"
     },
     {
       "artist": "Cesár Sampson",
@@ -1597,6 +1609,18 @@
       "youtube_watch_url": "https://www.youtube.com/watch?v=SwS45HBhzTs"
     },
     {
+      "artist": "MANG x DAOU",
+      "country": "Thailand",
+      "esc_final_place": 2,
+      "fire": false,
+      "flag": "🇹🇭",
+      "region": "asia",
+      "song": "Aroma",
+      "year": 2026,
+      "youtube_video_id": "V96Bd3Bqt60",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=V96Bd3Bqt60"
+    },
+    {
       "artist": "maNga",
       "country": "Turkey",
       "esc_final_place": 2,
@@ -2425,6 +2449,18 @@
       "youtube_watch_url": "https://www.youtube.com/watch?v=FxPm-Wz8qpY"
     },
     {
+      "artist": "Thinla",
+      "country": "Laos",
+      "esc_final_place": 5,
+      "fire": false,
+      "flag": "🇱🇦",
+      "region": "asia",
+      "song": "BAE",
+      "year": 2026,
+      "youtube_video_id": "4JpQcPTwYKA",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=4JpQcPTwYKA"
+    },
+    {
       "artist": "Tijana Bogićević",
       "country": "Serbia",
       "esc_final_place": "DNQ",
@@ -2475,14 +2511,14 @@
     {
       "artist": "Tóc Tiên",
       "country": "Vietnam",
-      "esc_final_place": "PENDING",
+      "esc_final_place": 3,
       "fire": false,
       "flag": "🇻🇳",
       "region": "asia",
       "song": "EM TIÊN",
       "year": 2026,
-      "youtube_video_id": "ZoLr_2xDK7s",
-      "youtube_watch_url": "https://www.youtube.com/watch?v=ZoLr_2xDK7s"
+      "youtube_video_id": "4flXEWQe_rs",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=4flXEWQe_rs"
     },
     {
       "artist": "Ulrikke",

@@ -62,6 +62,41 @@ def test_parse_asia_title_detects_type_segment() -> None:
     assert parsed.song == "Song"
 
 
+@pytest.mark.parametrize(
+    ("title", "country", "year"),
+    [
+        (
+            "Aina Abdul - Bluest Sky (LIVE) | 🇲🇾 Malaysia | "
+            "Eurovision Song Contest Asia 2026 | #EurovisionAsia",
+            "Malaysia",
+            2026,
+        ),
+        (
+            "CARMELLE - Sobra-Sobra (LIVE) | 🇵🇭 Philippines | "
+            "WINNER of Eurovision Asia 2026 | #EurovisionAsia",
+            "Philippines",
+            2026,
+        ),
+        (
+            "Thinla - BAE (LIVE) | 🇱🇦 Laos | Eurovision Song Contest Asia | "
+            "Bangkok 2026 | #EurovisionAsia",
+            "Laos",
+            2026,
+        ),
+    ],
+)
+def test_parse_asia_live_title_is_final_live(
+    title: str, country: str, year: int
+) -> None:
+    parsed = parse_video_title(title)
+    assert parsed is not None
+    assert parsed.extractor == "pipe_four_segment_asia_v1"
+    assert parsed.performance_category == "final_live"
+    assert parsed.country == country
+    assert parsed.year == year
+    assert "(LIVE)" not in parsed.song
+
+
 def test_european_pipe_four_segment_still_wins_for_european_titles() -> None:
     parsed = parse_video_title(
         "Tommy Cash - Espresso Macchiato | Estonia 🇪🇪 | Official Music Video | #Eurovision2025"

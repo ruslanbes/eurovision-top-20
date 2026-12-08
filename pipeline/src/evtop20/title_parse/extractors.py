@@ -4,8 +4,10 @@ from typing import Protocol
 
 from evtop20.performance_category import category_from_segment
 from evtop20.title_parse.helpers import (
+    ASIA_MARKER_PATTERN,
     derive_performance_segment_from_tail,
     extract_asia_year,
+    extract_bare_year,
     extract_year,
     parse_artist_song,
     parse_country_flag,
@@ -102,7 +104,13 @@ class PipeFourSegmentExtractor:
 
 
 class PipeFourSegmentAsiaExtractor:
-    """``Artist - Song | Country flag | Eurovision Song Contest Asia YYYY | tail``."""
+    """``Artist - Song | Country flag | Eurovision [Song Contest] Asia [YYYY] | tail…``.
+
+    Four or more pipe segments. The year comes from the Asia segment or, failing
+    that, the first later segment with a bare year (``Bangkok 2026``). Category:
+    an explicit type segment wins, then ``(LIVE)`` on the song means
+    ``final_live``, else :data:`ASIA_DEFAULT_PERFORMANCE_CATEGORY`.
+    """
 
     name = "pipe_four_segment_asia_v1"
 
@@ -110,20 +118,29 @@ class PipeFourSegmentAsiaExtractor:
         self, title: str, _youtube_video_id: str
     ) -> ParsedVideoTitle | None:
         parts = split_pipe_segments(title)
-        if len(parts) != 4:
+        if len(parts) < 4 or not ASIA_MARKER_PATTERN.search(parts[2]):
             return None
 
         year = extract_asia_year(parts[2])
+        if year is None:
+            year = next(
+                (y for y in map(extract_bare_year, parts[3:]) if y is not None),
+                None,
+            )
         artist_song = parse_artist_song(parts[0])
         country_flag = parse_country_flag(parts[1])
         if year is None or artist_song is None or country_flag is None:
             return None
 
-        artist, song, _live = artist_song
+        artist, song, live = artist_song
         country, flag = country_flag
+        segment_categories = (
+            category_from_segment(segment)
+            for segment in (strip_asia_year_phrase(parts[2]), *parts[3:])
+        )
         performance_category = (
-            category_from_segment(strip_asia_year_phrase(parts[2]))
-            or category_from_segment(parts[3])
+            next((c for c in segment_categories if c is not None), None)
+            or ("final_live" if live else None)
             or ASIA_DEFAULT_PERFORMANCE_CATEGORY
         )
         result = ParsedVideoTitle(

@@ -2,6 +2,21 @@
   "schema_version": 1,
   "entries": [
     {
+      "esc_final_place": 3,
+      "notes": "Vietnam — 3rd, Eurovision Song Contest Asia 2026 (grand final live).",
+      "youtube_video_id": "4flXEWQe_rs"
+    },
+    {
+      "esc_final_place": 5,
+      "notes": "Laos — 5th, Eurovision Song Contest Asia 2026.",
+      "youtube_video_id": "4JpQcPTwYKA"
+    },
+    {
+      "esc_final_place": 1,
+      "notes": "Philippines — winner, Eurovision Song Contest Asia 2026 (grand final live).",
+      "youtube_video_id": "ccfIW1zsNdM"
+    },
+    {
       "esc_final_place": "NON_ENTRY",
       "notes": "Promo mashup; not a competing song entry.",
       "youtube_video_id": "DGsL8hA-1rE"
@@ -17,6 +32,11 @@
       "youtube_video_id": "k5x086J5umo"
     },
     {
+      "esc_final_place": 1,
+      "notes": "Philippines — winner, Eurovision Song Contest Asia 2026 (national final performance).",
+      "youtube_video_id": "LZQg6YKsvJ8"
+    },
+    {
       "esc_final_place": "NON_ENTRY",
       "notes": "Interval-act style special.",
       "youtube_video_id": "M1cjEuT_uvg"
@@ -30,6 +50,21 @@
       "esc_final_place": "NON_ENTRY",
       "notes": "Europe Shine A Light group performance.",
       "youtube_video_id": "R_xmJcg1iBU"
+    },
+    {
+      "esc_final_place": 2,
+      "notes": "Thailand — 2nd, Eurovision Song Contest Asia 2026.",
+      "youtube_video_id": "V96Bd3Bqt60"
+    },
+    {
+      "esc_final_place": 4,
+      "notes": "Malaysia — 4th, Eurovision Song Contest Asia 2026.",
+      "youtube_video_id": "wk6BMLVwGfY"
+    },
+    {
+      "esc_final_place": 3,
+      "notes": "Vietnam — 3rd, Eurovision Song Contest Asia 2026 (national final performance).",
+      "youtube_video_id": "ZoLr_2xDK7s"
     }
   ]
 }

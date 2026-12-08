@@ -106,6 +106,21 @@
       "youtube_watch_url": "https://www.youtube.com/watch?v=CW6mQLBh6Js"
     },
     {
+      "artist": "Aina Abdul",
+      "country": "Malaysia",
+      "esc_final_place": 4,
+      "fire": false,
+      "flag": "🇲🇾",
+      "metadata_extractor": "pipe_four_segment_asia_v1",
+      "performance_category": "final_live",
+      "region": "asia",
+      "song": "Bluest Sky",
+      "video_title": "Aina Abdul - Bluest Sky (LIVE) | 🇲🇾 Malaysia | Eurovision Song Contest Asia 2026 | #EurovisionAsia",
+      "year": 2026,
+      "youtube_video_id": "wk6BMLVwGfY",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=wk6BMLVwGfY"
+    },
+    {
       "artist": "Akylas",
       "country": "Greece",
       "esc_final_place": 10,
@@ -933,7 +948,22 @@
     {
       "artist": "CARMELLE",
       "country": "Philippines",
-      "esc_final_place": "PENDING",
+      "esc_final_place": 1,
+      "fire": false,
+      "flag": "🇵🇭",
+      "metadata_extractor": "pipe_four_segment_asia_v1",
+      "performance_category": "final_live",
+      "region": "asia",
+      "song": "Sobra-Sobra",
+      "video_title": "CARMELLE - Sobra-Sobra (LIVE) | 🇵🇭 Philippines | WINNER of Eurovision Asia 2026 | #EurovisionAsia",
+      "year": 2026,
+      "youtube_video_id": "ccfIW1zsNdM",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=ccfIW1zsNdM"
+    },
+    {
+      "artist": "CARMELLE",
+      "country": "Philippines",
+      "esc_final_place": 1,
       "fire": false,
       "flag": "🇵🇭",
       "metadata_extractor": "pipe_four_segment_asia_v1",
@@ -3091,6 +3121,21 @@
       "youtube_watch_url": "https://www.youtube.com/watch?v=SwS45HBhzTs"
     },
     {
+      "artist": "MANG x DAOU",
+      "country": "Thailand",
+      "esc_final_place": 2,
+      "fire": false,
+      "flag": "🇹🇭",
+      "metadata_extractor": "pipe_four_segment_asia_v1",
+      "performance_category": "final_live",
+      "region": "asia",
+      "song": "Aroma",
+      "video_title": "MANG x DAOU - Aroma (LIVE) | 🇹🇭 Thailand | Eurovision Song Contest Asia 2026 | #EurovisionAsia",
+      "year": 2026,
+      "youtube_video_id": "V96Bd3Bqt60",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=V96Bd3Bqt60"
+    },
+    {
       "artist": "maNga",
       "country": "Turkey",
       "esc_final_place": 2,
@@ -4726,6 +4771,21 @@
       "youtube_watch_url": "https://www.youtube.com/watch?v=FxPm-Wz8qpY"
     },
     {
+      "artist": "Thinla",
+      "country": "Laos",
+      "esc_final_place": 5,
+      "fire": false,
+      "flag": "🇱🇦",
+      "metadata_extractor": "pipe_four_segment_asia_v1",
+      "performance_category": "final_live",
+      "region": "asia",
+      "song": "BAE",
+      "video_title": "Thinla - BAE (LIVE) | 🇱🇦 Laos | Eurovision Song Contest Asia | Bangkok 2026 | #EurovisionAsia",
+      "year": 2026,
+      "youtube_video_id": "4JpQcPTwYKA",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=4JpQcPTwYKA"
+    },
+    {
       "artist": "Tijana Bogićević",
       "country": "Serbia",
       "esc_final_place": "DNQ",
@@ -4818,7 +4878,22 @@
     {
       "artist": "Tóc Tiên",
       "country": "Vietnam",
-      "esc_final_place": "PENDING",
+      "esc_final_place": 3,
+      "fire": false,
+      "flag": "🇻🇳",
+      "metadata_extractor": "pipe_four_segment_asia_v1",
+      "performance_category": "final_live",
+      "region": "asia",
+      "song": "EM TIÊN",
+      "video_title": "Tóc Tiên - EM TIÊN (LIVE) | 🇻🇳 Vietnam | Eurovision Song Contest Asia 2026 | #EurovisionAsia",
+      "year": 2026,
+      "youtube_video_id": "4flXEWQe_rs",
+      "youtube_watch_url": "https://www.youtube.com/watch?v=4flXEWQe_rs"
+    },
+    {
+      "artist": "Tóc Tiên",
+      "country": "Vietnam",
+      "esc_final_place": 3,
       "fire": false,
       "flag": "🇻🇳",
       "metadata_extractor": "pipe_four_segment_asia_v1",

@@ -2,12 +2,12 @@
   "rows": [
     {
       "video_title": "Alexander Rybak - Fairytale (LIVE) | Norway 🇳🇴 | Grand Final | Winner of Eurovision 2009",
-      "top1": 12,
-      "top3": 38,
-      "top5": 58,
-      "top10": 75,
-      "top20": 80,
-      "chart_points": 616,
+      "top1": 13,
+      "top3": 39,
+      "top5": 59,
+      "top10": 76,
+      "top20": 81,
+      "chart_points": 631,
       "youtube_video_id": "WXwgZL4zx9o"
     },
     {
@@ -15,9 +15,9 @@
       "top1": 29,
       "top3": 37,
       "top5": 43,
-      "top10": 59,
-      "top20": 69,
-      "chart_points": 609,
+      "top10": 60,
+      "top20": 70,
+      "chart_points": 612,
       "youtube_video_id": "L_dWvTCdDQ4"
     },
     {
@@ -71,6 +71,26 @@
       "youtube_video_id": "R3D-r4ogr7s"
     },
     {
+      "video_title": "Tommy Cash - Espresso Macchiato (LIVE) | Estonia 🇪🇪 | Grand Final | Eurovision 2025",
+      "top1": 4,
+      "top3": 13,
+      "top5": 16,
+      "top10": 18,
+      "top20": 19,
+      "chart_points": 175,
+      "youtube_video_id": "9b9Z5HSCXOI"
+    },
+    {
+      "video_title": "Tommy Cash - Espresso Macchiato | Estonia 🇪🇪 | Official Music Video | #Eurovision2025",
+      "top1": 3,
+      "top3": 12,
+      "top5": 16,
+      "top10": 20,
+      "top20": 20,
+      "chart_points": 171,
+      "youtube_video_id": "5MS_Fczs_98"
+    },
+    {
       "video_title": "Eleni Foureira - Fuego (LIVE) | Cyprus 🇨🇾 | Grand Final | Eurovision 2018",
       "top1": 0,
       "top3": 10,
@@ -81,33 +101,13 @@
       "youtube_video_id": "vyDTbJ4wenY"
     },
     {
-      "video_title": "Tommy Cash - Espresso Macchiato (LIVE) | Estonia 🇪🇪 | Grand Final | Eurovision 2025",
-      "top1": 4,
-      "top3": 13,
-      "top5": 15,
-      "top10": 17,
-      "top20": 18,
-      "chart_points": 169,
-      "youtube_video_id": "9b9Z5HSCXOI"
-    },
-    {
-      "video_title": "Tommy Cash - Espresso Macchiato | Estonia 🇪🇪 | Official Music Video | #Eurovision2025",
-      "top1": 3,
-      "top3": 12,
-      "top5": 16,
-      "top10": 19,
-      "top20": 19,
-      "chart_points": 168,
-      "youtube_video_id": "5MS_Fczs_98"
-    },
-    {
       "video_title": "Baby Lasagna - Rim Tim Tagi Dim (LIVE) | Croatia 🇭🇷 | Grand Final | Eurovision 2024",
       "top1": 3,
       "top3": 10,
       "top5": 11,
-      "top10": 20,
-      "top20": 28,
-      "chart_points": 156,
+      "top10": 21,
+      "top20": 29,
+      "chart_points": 159,
       "youtube_video_id": "YIBjarAiAVc"
     },
     {
@@ -141,6 +141,16 @@
       "youtube_video_id": "l6rS8Dv5g-8"
     },
     {
+      "video_title": "Sunstroke Project & Olia Tira - Run Away | Moldova 🇲🇩 (Epic Sax Guy) | Grand Final | Eurovision 2010",
+      "top1": 2,
+      "top3": 2,
+      "top5": 7,
+      "top10": 19,
+      "top20": 30,
+      "chart_points": 107,
+      "youtube_video_id": "pHXDMe6QV-U"
+    },
+    {
       "video_title": "Jessy Matador - Allez Ola Olé (France) - Eurovision Song Contest 2010 - Music Video",
       "top1": 6,
       "top3": 7,
@@ -149,16 +159,6 @@
       "top20": 8,
       "chart_points": 106,
       "youtube_video_id": "IX2pxtkhx-M"
-    },
-    {
-      "video_title": "Sunstroke Project & Olia Tira - Run Away | Moldova 🇲🇩 (Epic Sax Guy) | Grand Final | Eurovision 2010",
-      "top1": 2,
-      "top3": 2,
-      "top5": 7,
-      "top10": 19,
-      "top20": 29,
-      "chart_points": 106,
-      "youtube_video_id": "pHXDMe6QV-U"
     },
     {
       "video_title": "Mahmood - Soldi (LIVE) | Italy 🇮🇹 | Grand Final | Eurovision 2019",
@@ -171,6 +171,16 @@
       "youtube_video_id": "M-aoyPa41Ic"
     },
     {
+      "video_title": "Joost Klein - Europapa (LIVE) | Netherlands 🇳🇱 | Second Semi-Final | Eurovision 2024",
+      "top1": 0,
+      "top3": 3,
+      "top5": 7,
+      "top10": 17,
+      "top20": 29,
+      "chart_points": 96,
+      "youtube_video_id": "IiHFnmI8pxg"
+    },
+    {
       "video_title": "maNga - We Could Be The Same - Turkey 🇹🇷 - Grand Final - Eurovision 2010",
       "top1": 0,
       "top3": 0,
@@ -181,14 +191,14 @@
       "youtube_video_id": "HB_GnnhNz-8"
     },
     {
-      "video_title": "Joost Klein - Europapa (LIVE) | Netherlands 🇳🇱 | Second Semi-Final | Eurovision 2024",
-      "top1": 0,
-      "top3": 3,
+      "video_title": "DARA - Bangaranga (LIVE) | Bulgaria 🇧🇬 | Grand Final | Winner of Eurovision 2026",
+      "top1": 4,
+      "top3": 7,
       "top5": 7,
-      "top10": 17,
-      "top20": 28,
-      "chart_points": 95,
-      "youtube_video_id": "IiHFnmI8pxg"
+      "top10": 7,
+      "top20": 7,
+      "chart_points": 90,
+      "youtube_video_id": "EltgrumKJfk"
     },
     {
       "video_title": "Lordi - Hard Rock Hallelujah (LIVE) | Finland 🇫🇮 | Grand Final | Winner of Eurovision 2006",
@@ -199,16 +209,6 @@
       "top20": 27,
       "chart_points": 84,
       "youtube_video_id": "gAh9NRGNhUU"
-    },
-    {
-      "video_title": "DARA - Bangaranga (LIVE) | Bulgaria 🇧🇬 | Grand Final | Winner of Eurovision 2026",
-      "top1": 4,
-      "top3": 6,
-      "top5": 6,
-      "top10": 6,
-      "top20": 6,
-      "chart_points": 80,
-      "youtube_video_id": "EltgrumKJfk"
     },
     {
       "video_title": "Sunstroke Project - Hey Mamma (LIVE feat. Epic Sax Guy) | Moldova 🇲🇩 | Grand Final | Eurovision 2017",
@@ -236,8 +236,8 @@
       "top3": 0,
       "top5": 0,
       "top10": 14,
-      "top20": 46,
-      "chart_points": 74,
+      "top20": 47,
+      "chart_points": 75,
       "youtube_video_id": "hfjHJneVonE"
     },
     {
@@ -276,8 +276,8 @@
       "top3": 1,
       "top5": 5,
       "top10": 13,
-      "top20": 21,
-      "chart_points": 66,
+      "top20": 22,
+      "chart_points": 67,
       "youtube_video_id": "-XyLecY2JyE"
     },
     {
@@ -306,8 +306,8 @@
       "top3": 0,
       "top5": 9,
       "top10": 10,
-      "top20": 15,
-      "chart_points": 62,
+      "top20": 16,
+      "chart_points": 63,
       "youtube_video_id": "DGsL8hA-1rE"
     },
     {
@@ -471,6 +471,16 @@
       "youtube_video_id": "8aUYzqAIdoM"
     },
     {
+      "video_title": "Akylas - Ferto (LIVE) | Greece 🇬🇷 | Grand Final | Eurovision 2026",
+      "top1": 0,
+      "top3": 2,
+      "top5": 3,
+      "top10": 6,
+      "top20": 7,
+      "chart_points": 36,
+      "youtube_video_id": "Rfd-6uAG4Rc"
+    },
+    {
       "video_title": "Blanche - City Lights (Belgium) Eurovision 2017 - Official Music Video",
       "top1": 0,
       "top3": 2,
@@ -479,16 +489,6 @@
       "top20": 5,
       "chart_points": 35,
       "youtube_video_id": "xbomdE81_mA"
-    },
-    {
-      "video_title": "Akylas - Ferto (LIVE) | Greece 🇬🇷 | Grand Final | Eurovision 2026",
-      "top1": 0,
-      "top3": 2,
-      "top5": 3,
-      "top10": 6,
-      "top20": 6,
-      "chart_points": 35,
-      "youtube_video_id": "Rfd-6uAG4Rc"
     },
     {
       "video_title": "Salvador Sobral - Amar Pelos Dois (LIVE) | Portugal 🇵🇹 | Grand Final | Winner of Eurovision 2017",
@@ -566,8 +566,8 @@
       "top3": 1,
       "top5": 3,
       "top10": 5,
-      "top20": 6,
-      "chart_points": 29,
+      "top20": 7,
+      "chart_points": 30,
       "youtube_video_id": "E2aL4xRzNXI"
     },
     {
@@ -851,6 +851,16 @@
       "youtube_video_id": "28oMEFgSoyk"
     },
     {
+      "video_title": "Alexandra Căpitănescu - Choke Me (LIVE) | Romania 🇷🇴 | Grand Final | Eurovision 2026",
+      "top1": 0,
+      "top3": 0,
+      "top5": 1,
+      "top10": 4,
+      "top20": 7,
+      "chart_points": 18,
+      "youtube_video_id": "TpMQ6dhcvvE"
+    },
+    {
       "video_title": "Melody - ESA DIVA (LIVE) | Spain 🇪🇸 | Grand Final | Eurovision 2025",
       "top1": 0,
       "top3": 0,
@@ -869,16 +879,6 @@
       "top20": 3,
       "chart_points": 17,
       "youtube_video_id": "YXHHDjiclxA"
-    },
-    {
-      "video_title": "Alexandra Căpitănescu - Choke Me (LIVE) | Romania 🇷🇴 | Grand Final | Eurovision 2026",
-      "top1": 0,
-      "top3": 0,
-      "top5": 1,
-      "top10": 4,
-      "top20": 6,
-      "chart_points": 17,
-      "youtube_video_id": "TpMQ6dhcvvE"
     },
     {
       "video_title": "Eden Golan - Hurricane | Israel 🇮🇱 | Official Music Video | Eurovision 2024",
@@ -1221,6 +1221,16 @@
       "youtube_video_id": "om91-RjTr8k"
     },
     {
+      "video_title": "CARMELLE - Sobra-Sobra (LIVE) | 🇵🇭 Philippines | WINNER of Eurovision Asia 2026 | #EurovisionAsia",
+      "top1": 0,
+      "top3": 1,
+      "top5": 1,
+      "top10": 1,
+      "top20": 1,
+      "chart_points": 10,
+      "youtube_video_id": "ccfIW1zsNdM"
+    },
+    {
       "video_title": "Eurovision Song Contest 2017 - Grand Final - Live",
       "top1": 0,
       "top3": 1,
@@ -1319,6 +1329,16 @@
       "top20": 2,
       "chart_points": 9,
       "youtube_video_id": "z101xtUBflU"
+    },
+    {
+      "video_title": "CARMELLE - Sobra-Sobra | The Philippines 🇵🇭 | Eurovision Song Contest Asia 2026 | #EurovisionAsia",
+      "top1": 0,
+      "top3": 0,
+      "top5": 1,
+      "top10": 2,
+      "top20": 2,
+      "chart_points": 9,
+      "youtube_video_id": "LZQg6YKsvJ8"
     },
     {
       "video_title": "Julia Samoylova - Flame Is Burning (Russia) Eurovision 2017 - Official Video",
@@ -1581,16 +1601,6 @@
       "youtube_video_id": "yxuO0qZITko"
     },
     {
-      "video_title": "CARMELLE - Sobra-Sobra | The Philippines 🇵🇭 | Eurovision Song Contest Asia 2026 | #EurovisionAsia",
-      "top1": 0,
-      "top3": 0,
-      "top5": 1,
-      "top10": 1,
-      "top20": 1,
-      "chart_points": 6,
-      "youtube_video_id": "LZQg6YKsvJ8"
-    },
-    {
       "video_title": "Diodato - Fai Rumore - Italy 🇮🇹 - Performance in Arena di Verona - Eurovision 2020",
       "top1": 0,
       "top3": 0,
@@ -1669,6 +1679,16 @@
       "top20": 1,
       "chart_points": 6,
       "youtube_video_id": "0td62XxnjBk"
+    },
+    {
+      "video_title": "Thinla - BAE (LIVE) | 🇱🇦 Laos | Eurovision Song Contest Asia | Bangkok 2026 | #EurovisionAsia",
+      "top1": 0,
+      "top3": 0,
+      "top5": 1,
+      "top10": 1,
+      "top20": 1,
+      "chart_points": 6,
+      "youtube_video_id": "4JpQcPTwYKA"
     },
     {
       "video_title": "Akylas - Ferto | Greece 🇬🇷 | Official Music Video | #Eurovision2026",
@@ -2491,6 +2511,16 @@
       "youtube_video_id": "bp2kfhuv8ZU"
     },
     {
+      "video_title": "Tóc Tiên - EM TIÊN (LIVE) | 🇻🇳 Vietnam | Eurovision Song Contest Asia 2026 | #EurovisionAsia",
+      "top1": 0,
+      "top3": 0,
+      "top5": 0,
+      "top10": 1,
+      "top20": 1,
+      "chart_points": 3,
+      "youtube_video_id": "4flXEWQe_rs"
+    },
+    {
       "video_title": "Ulrikke - Attention - Norway 🇳🇴- Official Video - Eurovision 2020",
       "top1": 0,
       "top3": 0,
@@ -2851,6 +2881,16 @@
       "youtube_video_id": "Hm8CIICKAJU"
     },
     {
+      "video_title": "Aina Abdul - Bluest Sky (LIVE) | 🇲🇾 Malaysia | Eurovision Song Contest Asia 2026 | #EurovisionAsia",
+      "top1": 0,
+      "top3": 0,
+      "top5": 0,
+      "top10": 0,
+      "top20": 1,
+      "chart_points": 1,
+      "youtube_video_id": "wk6BMLVwGfY"
+    },
+    {
       "video_title": "Alexandra Căpitănescu - Choke Me | Romania 🇷🇴 | Official Music Video | #Eurovision2026",
       "top1": 0,
       "top3": 0,
@@ -3129,6 +3169,16 @@
       "top20": 1,
       "chart_points": 1,
       "youtube_video_id": "2BYIou-oWXA"
+    },
+    {
+      "video_title": "MANG x DAOU - Aroma (LIVE) | 🇹🇭 Thailand | Eurovision Song Contest Asia 2026 | #EurovisionAsia",
+      "top1": 0,
+      "top3": 0,
+      "top5": 0,
+      "top10": 0,
+      "top20": 1,
+      "chart_points": 1,
+      "youtube_video_id": "V96Bd3Bqt60"
     },
     {
       "video_title": "Manizha - Russian Woman - LIVE - Russia 🇷🇺 - First Semi-Final - Eurovision 2021",

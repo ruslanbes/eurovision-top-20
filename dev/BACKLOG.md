@@ -36,6 +36,12 @@ Detail lives in `dev/tasks/<task-id>.md` when needed.
 - done_when: See `dev/tasks/the-other-top-20.md`.
 - notes: Song-grain; approved lead + 4-column table; snapshot in task doc.
 
+## charting-consistency
+- status: backlog
+- goal: Sortable “% of eligible episodes” (Consistency) column on Videos / Songs for any episode range.
+- done_when: See `dev/tasks/charting-consistency.md`.
+- notes: From r/eurovision leaderboard post; eligibility = first chart appearance (proxy matches the post's numbers). 8 open questions.
+
 ## april-prank
 - status: backlog
 - goal: April Fools’ emoji titles on Videos/Songs tables — song-keyed manual map, click-to-reveal, Apr 1 auto or query override.

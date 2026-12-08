@@ -15,8 +15,13 @@ const INSIGHT_ORDER: InsightDefinition[] = [
   dominantLeadersSong,
   alwaysSecondVideo,
   multiVersionEpisode,
-  postMayDebut,
 ];
+
+/**
+ * Parked insights — built and tested, but not rendered on the page.
+ * Move an entry into `INSIGHT_ORDER` to show it again.
+ */
+export const HIDDEN_INSIGHTS: InsightDefinition[] = [postMayDebut];
 
 const insightsById = Object.fromEntries(
   INSIGHT_ORDER.map((insight) => [insight.id, insight]),
