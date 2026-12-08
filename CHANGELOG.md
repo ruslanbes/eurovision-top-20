@@ -4,15 +4,21 @@ All notable changes to this project. Format based on [Keep a Changelog](https://
 
 ## [Unreleased]
 
+## [0.8.3] - 2026-12-08
+
 ### Added
 
-- **Eurovision Song Contest Asia 2027** results.
-- **Episode 2026-11**.
+- **Eurovision Song Contest Asia 2026** results — Contest Place for Asia entries.
+- [2026-11](https://www.youtube.com/watch?v=70k_JH7Kg-k) episode
 
 ### Changed
 
-- Build-up rank is now Europe-only.
+- **Build-up rank** is now Europe-only (no Region column).
 - **After May debut** insight is now hidden.
+
+### Fixed
+
+- Eurovision Song Contest Asia live performances are categorized as finals live.
 
 ## [0.8.2] - 2026-11-07
 
